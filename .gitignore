@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+airflow.db
+airflow.cfg
+logs/
+target/
+dbt_packages/
+.user.yml
+simple_auth_manager_passwords.json.generated
