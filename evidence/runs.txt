@@ -1,0 +1,211 @@
+Apache Airflow 3.1.6 standalone, PostgreSQL 16.2, dbt Core 1.10.15
+Чистая база PostgreSQL и запуски настоящим планировщиком Airflow.
+Ниже приведены фрагменты логов задач и вывод sql/verify.sql после каждого запуска.
+
+DAG state success
+run_id=proof_q1  params={"origin": "file", "batch_id": "2025-q1"}
+Airflow tasks {"check_quality": "success", "dbt_history": "success", "extract": "success", "load_ods": "success"}
+2026-12-15T21:07:12.675430Z DQ passed for 2025-q1: unique_key, required_fields, types, positive_rate, row_count (201)
+21:07:15  Running with dbt=1.10.15
+21:07:15  Registered adapter: postgres=1.10.0
+21:07:17  1 of 6 OK created sql view model ods.rate_events ............................... [CREATE VIEW in 0.11s]
+21:07:17  2 of 6 OK created sql table model ods.exchange_rate_history .................... [SELECT 201 in 0.05s]
+21:07:17  3 of 6 PASS history_intervals .................................................. [PASS in 0.05s]
+21:07:17  Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=6
+2026-12-15T21:07:12.161767Z RAW 2025-q1: 201 rows saved for 2025-03-31
+2026-12-15T21:07:13.690026Z ODS 2025-q1: upserted=201 deleted=0
+Pager usage is off.
+RAW
+ batch_id | report_date | expected_count | rows 
+----------+-------------+----------------+------
+ 2025-q1  | 2025-03-31  |            201 |  201
+(1 row)
+
+ODS
+ record_date | rows | duplicate_keys 
+-------------+------+----------------
+ 2025-03-31  |  201 |              0
+(1 row)
+
+Progress
+ report_date | batch_id |          captured_at          
+-------------+----------+-------------------------------
+ 2025-03-31  | 2025-q1  | 2026-12-15 22:02:00.133907+01
+(1 row)
+
+SCD2
+ versions | current_versions 
+----------+------------------
+      201 |              195
+(1 row)
+
+ country | currency | exchange_rate | valid_from | valid_to | is_current 
+---------+----------+---------------+------------+----------+------------
+ Albania | Lek      |         90.96 | 2025-03-31 |          | t
+(1 row)
+SHA-256 {"ODS": "38a1db03fac655828ec11eeb8e41c43d1ffe4eab064cc1bc868e3166b8e44029", "Progress": "dbd0c01c18a6fdde447050715afaa3ed1690ca50279552596d063a36d702b9e8", "RAW": "a356652dd64f09e533924bdbbdad4caac9d8cda53267b262c7b0516eb8f43514", "SCD2": "9e4a1d2e395decc8a56bfdd61f4a1311cbca377ca03b8b73aece62e9636cc87a"}
+
+DAG state success
+run_id=proof_q2  params={"origin": "file", "batch_id": "2025-q2"}
+Airflow tasks {"check_quality": "success", "dbt_history": "success", "extract": "success", "load_ods": "success"}
+2026-12-15T21:07:22.568237Z DQ passed for 2025-q2: unique_key, required_fields, types, positive_rate, row_count (172)
+21:07:25  Running with dbt=1.10.15
+21:07:25  Registered adapter: postgres=1.10.0
+21:07:27  1 of 6 OK created sql view model ods.rate_events ............................... [CREATE VIEW in 0.07s]
+21:07:27  2 of 6 OK created sql table model ods.exchange_rate_history .................... [SELECT 332 in 0.05s]
+21:07:27  3 of 6 PASS history_intervals .................................................. [PASS in 0.04s]
+21:07:27  Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=6
+2026-12-15T21:07:21.525537Z RAW 2025-q2: 172 rows saved for 2025-06-30
+2026-12-15T21:07:23.676730Z ODS 2025-q2: upserted=172 deleted=0
+Pager usage is off.
+RAW
+ batch_id | report_date | expected_count | rows 
+----------+-------------+----------------+------
+ 2025-q1  | 2025-03-31  |            201 |  201
+ 2025-q2  | 2025-06-30  |            172 |  172
+(2 rows)
+
+ODS
+ record_date | rows | duplicate_keys 
+-------------+------+----------------
+ 2025-03-31  |  201 |              0
+ 2025-06-30  |  172 |              0
+(2 rows)
+
+Progress
+ report_date | batch_id |          captured_at          
+-------------+----------+-------------------------------
+ 2025-03-31  | 2025-q1  | 2026-12-15 22:02:00.133907+01
+ 2025-06-30  | 2025-q2  | 2026-12-15 22:01:59.868173+01
+(2 rows)
+
+SCD2
+ versions | current_versions 
+----------+------------------
+      332 |              195
+(1 row)
+
+ country | currency | exchange_rate | valid_from |  valid_to  | is_current 
+---------+----------+---------------+------------+------------+------------
+ Albania | Lek      |         90.96 | 2025-03-31 | 2025-06-30 | f
+ Albania | Lek      |         83.22 | 2025-06-30 |            | t
+(2 rows)
+SHA-256 {"ODS": "39fb42209011c99f1afcbda54e9f4f36b31672500808831ad740592199740557", "Progress": "5aec6cc8a0b7475c7cb7c139f1731b5114d1c8a741307a5f2e8895b0b903fd67", "RAW": "1dab45bc466e08b07c1af059fc6c742ed374ec39677ed816f6f520bfdd22a88e", "SCD2": "3ca417145e7afe6964174563a22b45f69bd9521df46a752c412a2e1416824fe3"}
+
+DAG state success
+run_id=proof_q2_repeat  params={"origin": "file", "batch_id": "2025-q2"}
+Airflow tasks {"check_quality": "success", "dbt_history": "success", "extract": "success", "load_ods": "success"}
+2026-12-15T21:07:32.638642Z DQ passed for 2025-q2: unique_key, required_fields, types, positive_rate, row_count (172)
+21:07:35  Running with dbt=1.10.15
+21:07:35  Registered adapter: postgres=1.10.0
+21:07:37  1 of 6 OK created sql view model ods.rate_events ............................... [CREATE VIEW in 0.09s]
+21:07:37  2 of 6 OK created sql table model ods.exchange_rate_history .................... [SELECT 332 in 0.05s]
+21:07:37  3 of 6 PASS history_intervals .................................................. [PASS in 0.05s]
+21:07:37  Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=6
+2026-12-15T21:07:31.575654Z RAW 2025-q2: saved input reused
+2026-12-15T21:07:33.663993Z ODS 2025-q2: skipped, upserted=0 deleted=0
+Pager usage is off.
+RAW
+ batch_id | report_date | expected_count | rows 
+----------+-------------+----------------+------
+ 2025-q1  | 2025-03-31  |            201 |  201
+ 2025-q2  | 2025-06-30  |            172 |  172
+(2 rows)
+
+ODS
+ record_date | rows | duplicate_keys 
+-------------+------+----------------
+ 2025-03-31  |  201 |              0
+ 2025-06-30  |  172 |              0
+(2 rows)
+
+Progress
+ report_date | batch_id |          captured_at          
+-------------+----------+-------------------------------
+ 2025-03-31  | 2025-q1  | 2026-12-15 22:02:00.133907+01
+ 2025-06-30  | 2025-q2  | 2026-12-15 22:01:59.868173+01
+(2 rows)
+
+SCD2
+ versions | current_versions 
+----------+------------------
+      332 |              195
+(1 row)
+
+ country | currency | exchange_rate | valid_from |  valid_to  | is_current 
+---------+----------+---------------+------------+------------+------------
+ Albania | Lek      |         90.96 | 2025-03-31 | 2025-06-30 | f
+ Albania | Lek      |         83.22 | 2025-06-30 |            | t
+(2 rows)
+SHA-256 {"ODS": "39fb42209011c99f1afcbda54e9f4f36b31672500808831ad740592199740557", "Progress": "5aec6cc8a0b7475c7cb7c139f1731b5114d1c8a741307a5f2e8895b0b903fd67", "RAW": "1dab45bc466e08b07c1af059fc6c742ed374ec39677ed816f6f520bfdd22a88e", "SCD2": "3ca417145e7afe6964174563a22b45f69bd9521df46a752c412a2e1416824fe3"}
+
+DAG state failed
+run_id=proof_bad_rates  params={"origin": "file", "batch_id": "bad-rates"}
+Airflow tasks {"check_quality": "failed", "dbt_history": "upstream_failed", "extract": "success", "load_ods": "upstream_failed"}
+2026-12-15T21:07:42.672155Z AirflowFailException DQ failed for bad-rates: positive_rate=1, unique_key=1
+2026-12-15T21:07:41.635358Z RAW bad-rates: 2 rows saved for 2025-03-31
+Pager usage is off.
+RAW
+ batch_id  | report_date | expected_count | rows 
+-----------+-------------+----------------+------
+ 2025-q1   | 2025-03-31  |            201 |  201
+ bad-rates | 2025-03-31  |              2 |    2
+ 2025-q2   | 2025-06-30  |            172 |  172
+(3 rows)
+
+ODS
+ record_date | rows | duplicate_keys 
+-------------+------+----------------
+ 2025-03-31  |  201 |              0
+ 2025-06-30  |  172 |              0
+(2 rows)
+
+Progress
+ report_date | batch_id |          captured_at          
+-------------+----------+-------------------------------
+ 2025-03-31  | 2025-q1  | 2026-12-15 22:02:00.133907+01
+ 2025-06-30  | 2025-q2  | 2026-12-15 22:01:59.868173+01
+(2 rows)
+
+SCD2
+ versions | current_versions 
+----------+------------------
+      332 |              195
+(1 row)
+
+ country | currency | exchange_rate | valid_from |  valid_to  | is_current 
+---------+----------+---------------+------------+------------+------------
+ Albania | Lek      |         90.96 | 2025-03-31 | 2025-06-30 | f
+ Albania | Lek      |         83.22 | 2025-06-30 |            | t
+(2 rows)
+SHA-256 {"ODS": "39fb42209011c99f1afcbda54e9f4f36b31672500808831ad740592199740557", "Progress": "5aec6cc8a0b7475c7cb7c139f1731b5114d1c8a741307a5f2e8895b0b903fd67", "RAW": "c20824fceab2fe4769225ca85cbc9c5eb34d295e33d2e00d55988a7abc72b380", "SCD2": "3ca417145e7afe6964174563a22b45f69bd9521df46a752c412a2e1416824fe3"}
+
+Проверка загрузки из API
+run_id=proof_live_api params={"origin":"api","batch_id":"live-q2","report_date":"2025-06-30"}
+DAG state success
+Airflow tasks {"check_quality": "success", "dbt_history": "success", "extract": "success", "load_ods": "success"}
+2026-12-15T21:07:56.397002Z API 2025-06-30 page 1: 100 rows
+2026-12-15T21:07:56.771955Z API 2025-06-30 page 2: 72 rows
+2026-12-15T21:07:56.776504Z RAW live-q2: 172 rows saved for 2025-06-30
+2026-12-15T21:07:57.580581Z DQ passed for live-q2: unique_key, required_fields, types, positive_rate, row_count (172)
+2026-12-15T21:07:58.634317Z ODS live-q2: upserted=0 deleted=0
+21:08:00  Running with dbt=1.10.15
+21:08:00  Registered adapter: postgres=1.10.0
+21:08:02  1 of 6 OK created sql view model ods.rate_events ............................... [CREATE VIEW in 0.07s]
+21:08:02  2 of 6 OK created sql table model ods.exchange_rate_history .................... [SELECT 332 in 0.05s]
+21:08:02  3 of 6 PASS history_intervals .................................................. [PASS in 0.05s]
+21:08:02  Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=6
+
+Проверка запоздавшего отчёта, исправления и удаления на отдельной чистой базе
+RAW 2025-q2: 172 rows saved for 2025-06-30
+DQ passed for 2025-q2: unique_key, required_fields, types, positive_rate, row_count (172)
+ODS 2025-q2: upserted=172 deleted=0
+RAW 2025-q1: 201 rows saved for 2025-03-31
+DQ passed for 2025-q1: unique_key, required_fields, types, positive_rate, row_count (201)
+ODS 2025-q1: upserted=201 deleted=0
+Late arrival: March after June -> 373 rows across two reports.
+DQ passed for q1-revision-test: unique_key, required_fields, types, positive_rate, row_count (200)
+ODS q1-revision-test: upserted=1 deleted=1
+DQ passed for 2025-q1: unique_key, required_fields, types, positive_rate, row_count (201)
+ODS 2025-q1: skipped, upserted=0 deleted=0
+Revision: updated one course, deleted one absent key, June unchanged, superseded replay skipped.

@@ -1,0 +1,1816 @@
+{
+  "report_date": "2025-03-31",
+  "captured_at": "2026-12-15T21:02:00.133907+00:00",
+  "total_count": 201,
+  "data": [
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Afghanistan",
+      "currency": "Afghani",
+      "exchange_rate": "70.86",
+      "src_line_nbr": "1",
+      "country_currency_desc": "Afghanistan-Afghani"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Albania",
+      "currency": "Lek",
+      "exchange_rate": "90.96",
+      "src_line_nbr": "2",
+      "country_currency_desc": "Albania-Lek"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Algeria",
+      "currency": "Dinar",
+      "exchange_rate": "133.497",
+      "src_line_nbr": "3",
+      "country_currency_desc": "Algeria-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Angola",
+      "currency": "Kwanza",
+      "exchange_rate": "912.0",
+      "src_line_nbr": "4",
+      "country_currency_desc": "Angola-Kwanza"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Antigua & Barbuda",
+      "currency": "East Caribbean Dollar",
+      "exchange_rate": "2.7",
+      "src_line_nbr": "5",
+      "country_currency_desc": "Antigua & Barbuda-East Caribbean Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Argentina",
+      "currency": "Peso",
+      "exchange_rate": "1093.0",
+      "src_line_nbr": "6",
+      "country_currency_desc": "Argentina-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-04-15",
+      "country": "Argentina",
+      "currency": "Peso",
+      "exchange_rate": "1230.0",
+      "src_line_nbr": "7",
+      "country_currency_desc": "Argentina-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Armenia",
+      "currency": "Dram",
+      "exchange_rate": "390.0",
+      "src_line_nbr": "8",
+      "country_currency_desc": "Armenia-Dram"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Australia",
+      "currency": "Dollar",
+      "exchange_rate": "1.6",
+      "src_line_nbr": "9",
+      "country_currency_desc": "Australia-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Austria",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "10",
+      "country_currency_desc": "Austria-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Azerbaijan",
+      "currency": "Manat",
+      "exchange_rate": "1.7",
+      "src_line_nbr": "11",
+      "country_currency_desc": "Azerbaijan-Manat"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Bahamas",
+      "currency": "Dollar",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "12",
+      "country_currency_desc": "Bahamas-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Bahrain",
+      "currency": "Dinar",
+      "exchange_rate": "0.377",
+      "src_line_nbr": "13",
+      "country_currency_desc": "Bahrain-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Bangladesh",
+      "currency": "Taka",
+      "exchange_rate": "121.0",
+      "src_line_nbr": "14",
+      "country_currency_desc": "Bangladesh-Taka"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Barbados",
+      "currency": "Dollar",
+      "exchange_rate": "2.02",
+      "src_line_nbr": "15",
+      "country_currency_desc": "Barbados-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Belarus",
+      "currency": "New Ruble",
+      "exchange_rate": "3.118",
+      "src_line_nbr": "16",
+      "country_currency_desc": "Belarus-New Ruble"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Belgium",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "17",
+      "country_currency_desc": "Belgium-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Belize",
+      "currency": "Dollar",
+      "exchange_rate": "2.0",
+      "src_line_nbr": "18",
+      "country_currency_desc": "Belize-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Benin",
+      "currency": "Cfa Franc",
+      "exchange_rate": "604.5",
+      "src_line_nbr": "19",
+      "country_currency_desc": "Benin-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Bermuda",
+      "currency": "Dollar",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "20",
+      "country_currency_desc": "Bermuda-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Bolivia",
+      "currency": "Boliviano",
+      "exchange_rate": "6.86",
+      "src_line_nbr": "21",
+      "country_currency_desc": "Bolivia-Boliviano"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Bosnia",
+      "currency": "Marka",
+      "exchange_rate": "1.807",
+      "src_line_nbr": "22",
+      "country_currency_desc": "Bosnia-Marka"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Botswana",
+      "currency": "Pula",
+      "exchange_rate": "13.643",
+      "src_line_nbr": "23",
+      "country_currency_desc": "Botswana-Pula"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Brazil",
+      "currency": "Real",
+      "exchange_rate": "5.758",
+      "src_line_nbr": "24",
+      "country_currency_desc": "Brazil-Real"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Brunei",
+      "currency": "Dollar",
+      "exchange_rate": "1.342",
+      "src_line_nbr": "25",
+      "country_currency_desc": "Brunei-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Bulgaria",
+      "currency": "Lev New",
+      "exchange_rate": "1.807",
+      "src_line_nbr": "26",
+      "country_currency_desc": "Bulgaria-Lev New"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Burkina Faso",
+      "currency": "Cfa Franc",
+      "exchange_rate": "604.5",
+      "src_line_nbr": "27",
+      "country_currency_desc": "Burkina Faso-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Burundi",
+      "currency": "Franc",
+      "exchange_rate": "2900.0",
+      "src_line_nbr": "28",
+      "country_currency_desc": "Burundi-Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cambodia",
+      "currency": "Riel",
+      "exchange_rate": "3990.5",
+      "src_line_nbr": "29",
+      "country_currency_desc": "Cambodia-Riel"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cameroon",
+      "currency": "Cfa Franc",
+      "exchange_rate": "605.6",
+      "src_line_nbr": "30",
+      "country_currency_desc": "Cameroon-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Canada",
+      "currency": "Dollar",
+      "exchange_rate": "1.435",
+      "src_line_nbr": "31",
+      "country_currency_desc": "Canada-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cape Verde",
+      "currency": "Escudo",
+      "exchange_rate": "101.88",
+      "src_line_nbr": "32",
+      "country_currency_desc": "Cape Verde-Escudo"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cayman Islands",
+      "currency": "Dollar",
+      "exchange_rate": "0.82",
+      "src_line_nbr": "33",
+      "country_currency_desc": "Cayman Islands-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Central African Republic",
+      "currency": "Cfa Franc",
+      "exchange_rate": "605.6",
+      "src_line_nbr": "34",
+      "country_currency_desc": "Central African Republic-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Chad",
+      "currency": "Cfa Franc",
+      "exchange_rate": "605.6",
+      "src_line_nbr": "35",
+      "country_currency_desc": "Chad-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Chile",
+      "currency": "Peso",
+      "exchange_rate": "953.76",
+      "src_line_nbr": "36",
+      "country_currency_desc": "Chile-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "China",
+      "currency": "Renminbi",
+      "exchange_rate": "7.253",
+      "src_line_nbr": "37",
+      "country_currency_desc": "China-Renminbi"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Colombia",
+      "currency": "Peso",
+      "exchange_rate": "4201.42",
+      "src_line_nbr": "38",
+      "country_currency_desc": "Colombia-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Comoros",
+      "currency": "Franc",
+      "exchange_rate": "456.07",
+      "src_line_nbr": "39",
+      "country_currency_desc": "Comoros-Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Congo",
+      "currency": "Cfa Franc",
+      "exchange_rate": "605.6",
+      "src_line_nbr": "40",
+      "country_currency_desc": "Congo-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Costa Rica",
+      "currency": "Colon",
+      "exchange_rate": "497.33",
+      "src_line_nbr": "41",
+      "country_currency_desc": "Costa Rica-Colon"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cote D'Ivoire",
+      "currency": "Cfa Franc",
+      "exchange_rate": "604.5",
+      "src_line_nbr": "42",
+      "country_currency_desc": "Cote D'Ivoire-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Croatia",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "43",
+      "country_currency_desc": "Croatia-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Croatia",
+      "currency": "Kuna",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "44",
+      "country_currency_desc": "Croatia-Kuna"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cross Border",
+      "currency": "Euro",
+      "exchange_rate": "0.92",
+      "src_line_nbr": "45",
+      "country_currency_desc": "Cross Border-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cuba",
+      "currency": "Chavito",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "46",
+      "country_currency_desc": "Cuba-Chavito"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cuba",
+      "currency": "Peso",
+      "exchange_rate": "24.0",
+      "src_line_nbr": "47",
+      "country_currency_desc": "Cuba-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Curacao",
+      "currency": "Caribbean Guilder",
+      "exchange_rate": "1.78",
+      "src_line_nbr": "48",
+      "country_currency_desc": "Curacao-Caribbean Guilder"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Cyprus",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "49",
+      "country_currency_desc": "Cyprus-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Czech Republic",
+      "currency": "Koruna",
+      "exchange_rate": "22.371",
+      "src_line_nbr": "50",
+      "country_currency_desc": "Czech Republic-Koruna"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Democratic Republic Of Congo",
+      "currency": "Congolese Franc",
+      "exchange_rate": "2863.0",
+      "src_line_nbr": "51",
+      "country_currency_desc": "Democratic Republic Of Congo-Congolese Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Denmark",
+      "currency": "Krone",
+      "exchange_rate": "6.894",
+      "src_line_nbr": "52",
+      "country_currency_desc": "Denmark-Krone"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Djibouti",
+      "currency": "Franc",
+      "exchange_rate": "177.0",
+      "src_line_nbr": "53",
+      "country_currency_desc": "Djibouti-Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Dominican Republic",
+      "currency": "Peso",
+      "exchange_rate": "63.02",
+      "src_line_nbr": "54",
+      "country_currency_desc": "Dominican Republic-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Ecuador",
+      "currency": "Dolares",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "55",
+      "country_currency_desc": "Ecuador-Dolares"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Egypt",
+      "currency": "Pound",
+      "exchange_rate": "50.52",
+      "src_line_nbr": "56",
+      "country_currency_desc": "Egypt-Pound"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "El Salvador",
+      "currency": "Dollar",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "57",
+      "country_currency_desc": "El Salvador-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Equatorial Guinea",
+      "currency": "Cfa Franc",
+      "exchange_rate": "605.6",
+      "src_line_nbr": "58",
+      "country_currency_desc": "Equatorial Guinea-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Eritrea",
+      "currency": "Nakfa",
+      "exchange_rate": "15.0",
+      "src_line_nbr": "59",
+      "country_currency_desc": "Eritrea-Nakfa"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Eritrea",
+      "currency": "Nakfa Salary Payment",
+      "exchange_rate": "15.0",
+      "src_line_nbr": "60",
+      "country_currency_desc": "Eritrea-Nakfa Salary Payment"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Estonia",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "61",
+      "country_currency_desc": "Estonia-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Eswatini",
+      "currency": "Lilangeni",
+      "exchange_rate": "18.366",
+      "src_line_nbr": "62",
+      "country_currency_desc": "Eswatini-Lilangeni"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Ethiopia",
+      "currency": "Birr",
+      "exchange_rate": "128.88",
+      "src_line_nbr": "63",
+      "country_currency_desc": "Ethiopia-Birr"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Euro Zone",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "64",
+      "country_currency_desc": "Euro Zone-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Fiji",
+      "currency": "Dollar",
+      "exchange_rate": "2.282",
+      "src_line_nbr": "65",
+      "country_currency_desc": "Fiji-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Finland",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "66",
+      "country_currency_desc": "Finland-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "France",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "67",
+      "country_currency_desc": "France-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Gabon",
+      "currency": "Cfa Franc",
+      "exchange_rate": "605.6",
+      "src_line_nbr": "68",
+      "country_currency_desc": "Gabon-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Gambia",
+      "currency": "Dalasi",
+      "exchange_rate": "71.0",
+      "src_line_nbr": "69",
+      "country_currency_desc": "Gambia-Dalasi"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Georgia",
+      "currency": "Lari",
+      "exchange_rate": "2.732",
+      "src_line_nbr": "70",
+      "country_currency_desc": "Georgia-Lari"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Germany",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "71",
+      "country_currency_desc": "Germany-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Ghana",
+      "currency": "Cedi",
+      "exchange_rate": "15.45",
+      "src_line_nbr": "72",
+      "country_currency_desc": "Ghana-Cedi"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-05-15",
+      "country": "Ghana",
+      "currency": "Cedi",
+      "exchange_rate": "12.4",
+      "src_line_nbr": "73",
+      "country_currency_desc": "Ghana-Cedi"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Greece",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "74",
+      "country_currency_desc": "Greece-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Grenada",
+      "currency": "East Caribbean Dollar",
+      "exchange_rate": "2.7",
+      "src_line_nbr": "75",
+      "country_currency_desc": "Grenada-East Caribbean Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Guatemala",
+      "currency": "Quetzal",
+      "exchange_rate": "7.705",
+      "src_line_nbr": "76",
+      "country_currency_desc": "Guatemala-Quetzal"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Guinea Bissau",
+      "currency": "Cfa Franc",
+      "exchange_rate": "604.5",
+      "src_line_nbr": "77",
+      "country_currency_desc": "Guinea Bissau-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Guinea",
+      "currency": "Franc",
+      "exchange_rate": "8606.0",
+      "src_line_nbr": "78",
+      "country_currency_desc": "Guinea-Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Guyana",
+      "currency": "Dollar",
+      "exchange_rate": "215.0",
+      "src_line_nbr": "79",
+      "country_currency_desc": "Guyana-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Haiti",
+      "currency": "Gourde",
+      "exchange_rate": "130.373",
+      "src_line_nbr": "80",
+      "country_currency_desc": "Haiti-Gourde"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Honduras",
+      "currency": "Lempira",
+      "exchange_rate": "25.562",
+      "src_line_nbr": "81",
+      "country_currency_desc": "Honduras-Lempira"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Hong Kong",
+      "currency": "Dollar",
+      "exchange_rate": "7.779",
+      "src_line_nbr": "82",
+      "country_currency_desc": "Hong Kong-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Hungary",
+      "currency": "Forint",
+      "exchange_rate": "371.67",
+      "src_line_nbr": "83",
+      "country_currency_desc": "Hungary-Forint"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Iceland",
+      "currency": "Krona",
+      "exchange_rate": "131.71",
+      "src_line_nbr": "84",
+      "country_currency_desc": "Iceland-Krona"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "India",
+      "currency": "Rupee",
+      "exchange_rate": "85.417",
+      "src_line_nbr": "85",
+      "country_currency_desc": "India-Rupee"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Indonesia",
+      "currency": "Rupiah",
+      "exchange_rate": "16525.94",
+      "src_line_nbr": "86",
+      "country_currency_desc": "Indonesia-Rupiah"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Iran",
+      "currency": "Rial",
+      "exchange_rate": "42000.0",
+      "src_line_nbr": "87",
+      "country_currency_desc": "Iran-Rial"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Iraq",
+      "currency": "Dinar",
+      "exchange_rate": "1309.0",
+      "src_line_nbr": "88",
+      "country_currency_desc": "Iraq-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Ireland",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "89",
+      "country_currency_desc": "Ireland-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Israel",
+      "currency": "Shekel",
+      "exchange_rate": "3.722",
+      "src_line_nbr": "90",
+      "country_currency_desc": "Israel-Shekel"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Italy",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "91",
+      "country_currency_desc": "Italy-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Jamaica",
+      "currency": "Dollar",
+      "exchange_rate": "159.0",
+      "src_line_nbr": "92",
+      "country_currency_desc": "Jamaica-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Japan",
+      "currency": "Yen",
+      "exchange_rate": "149.36",
+      "src_line_nbr": "93",
+      "country_currency_desc": "Japan-Yen"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Jordan",
+      "currency": "Dinar",
+      "exchange_rate": "0.708",
+      "src_line_nbr": "94",
+      "country_currency_desc": "Jordan-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Kazakhstan",
+      "currency": "Tenge",
+      "exchange_rate": "503.25",
+      "src_line_nbr": "95",
+      "country_currency_desc": "Kazakhstan-Tenge"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Kenya",
+      "currency": "Shilling",
+      "exchange_rate": "129.2",
+      "src_line_nbr": "96",
+      "country_currency_desc": "Kenya-Shilling"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Korea",
+      "currency": "Won",
+      "exchange_rate": "1473.69",
+      "src_line_nbr": "97",
+      "country_currency_desc": "Korea-Won"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Kosovo",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "98",
+      "country_currency_desc": "Kosovo-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Kuwait",
+      "currency": "Dinar",
+      "exchange_rate": "0.308",
+      "src_line_nbr": "99",
+      "country_currency_desc": "Kuwait-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Kyrgyzstan",
+      "currency": "Som",
+      "exchange_rate": "86.5",
+      "src_line_nbr": "100",
+      "country_currency_desc": "Kyrgyzstan-Som"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Laos",
+      "currency": "Kip",
+      "exchange_rate": "21549.0",
+      "src_line_nbr": "101",
+      "country_currency_desc": "Laos-Kip"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Latvia",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "102",
+      "country_currency_desc": "Latvia-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Lebanon",
+      "currency": "Pound",
+      "exchange_rate": "89500.0",
+      "src_line_nbr": "103",
+      "country_currency_desc": "Lebanon-Pound"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Lesotho",
+      "currency": "Maloti",
+      "exchange_rate": "18.366",
+      "src_line_nbr": "104",
+      "country_currency_desc": "Lesotho-Maloti"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Liberia",
+      "currency": "Dollar",
+      "exchange_rate": "198.0",
+      "src_line_nbr": "105",
+      "country_currency_desc": "Liberia-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Libya",
+      "currency": "Dinar",
+      "exchange_rate": "4.825",
+      "src_line_nbr": "106",
+      "country_currency_desc": "Libya-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-04-15",
+      "country": "Libya",
+      "currency": "Dinar",
+      "exchange_rate": "5.463",
+      "src_line_nbr": "107",
+      "country_currency_desc": "Libya-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Lithuania",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "108",
+      "country_currency_desc": "Lithuania-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Luxembourg",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "109",
+      "country_currency_desc": "Luxembourg-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Madagascar",
+      "currency": "Ariary",
+      "exchange_rate": "4710.0",
+      "src_line_nbr": "110",
+      "country_currency_desc": "Madagascar-Ariary"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Malawi",
+      "currency": "Kwacha",
+      "exchange_rate": "1751.0",
+      "src_line_nbr": "111",
+      "country_currency_desc": "Malawi-Kwacha"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Malaysia",
+      "currency": "Ringgit",
+      "exchange_rate": "4.435",
+      "src_line_nbr": "112",
+      "country_currency_desc": "Malaysia-Ringgit"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Maldives",
+      "currency": "Rufiyaa",
+      "exchange_rate": "15.42",
+      "src_line_nbr": "113",
+      "country_currency_desc": "Maldives-Rufiyaa"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Mali",
+      "currency": "Cfa Franc",
+      "exchange_rate": "604.5",
+      "src_line_nbr": "114",
+      "country_currency_desc": "Mali-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Malta",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "115",
+      "country_currency_desc": "Malta-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Marshall Islands",
+      "currency": "U.S. Dollar",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "116",
+      "country_currency_desc": "Marshall Islands-U.S. Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Mauritania",
+      "currency": "Ouguiya",
+      "exchange_rate": "39.79",
+      "src_line_nbr": "117",
+      "country_currency_desc": "Mauritania-Ouguiya"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Mauritius",
+      "currency": "Rupee",
+      "exchange_rate": "45.48",
+      "src_line_nbr": "118",
+      "country_currency_desc": "Mauritius-Rupee"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Mexico",
+      "currency": "Peso",
+      "exchange_rate": "20.386",
+      "src_line_nbr": "119",
+      "country_currency_desc": "Mexico-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Micronesia",
+      "currency": "U.S. Dollar",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "120",
+      "country_currency_desc": "Micronesia-U.S. Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Moldova",
+      "currency": "Leu",
+      "exchange_rate": "17.8",
+      "src_line_nbr": "121",
+      "country_currency_desc": "Moldova-Leu"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Mongolia",
+      "currency": "Tugrik",
+      "exchange_rate": "3488.0",
+      "src_line_nbr": "122",
+      "country_currency_desc": "Mongolia-Tugrik"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Montenegro",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "123",
+      "country_currency_desc": "Montenegro-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Morocco",
+      "currency": "Dirham",
+      "exchange_rate": "9.631",
+      "src_line_nbr": "124",
+      "country_currency_desc": "Morocco-Dirham"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Mozambique",
+      "currency": "Metical",
+      "exchange_rate": "63.25",
+      "src_line_nbr": "125",
+      "country_currency_desc": "Mozambique-Metical"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Myanmar",
+      "currency": "Kyat",
+      "exchange_rate": "3607.0",
+      "src_line_nbr": "126",
+      "country_currency_desc": "Myanmar-Kyat"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Namibia",
+      "currency": "Dollar",
+      "exchange_rate": "18.366",
+      "src_line_nbr": "127",
+      "country_currency_desc": "Namibia-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Nepal",
+      "currency": "Rupee",
+      "exchange_rate": "136.75",
+      "src_line_nbr": "128",
+      "country_currency_desc": "Nepal-Rupee"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Netherlands",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "129",
+      "country_currency_desc": "Netherlands-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "New Zealand",
+      "currency": "Dollar",
+      "exchange_rate": "1.758",
+      "src_line_nbr": "130",
+      "country_currency_desc": "New Zealand-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Nicaragua",
+      "currency": "Cordoba",
+      "exchange_rate": "36.6",
+      "src_line_nbr": "131",
+      "country_currency_desc": "Nicaragua-Cordoba"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Niger",
+      "currency": "Cfa Franc",
+      "exchange_rate": "604.5",
+      "src_line_nbr": "132",
+      "country_currency_desc": "Niger-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Nigeria",
+      "currency": "Naira",
+      "exchange_rate": "1530.0",
+      "src_line_nbr": "133",
+      "country_currency_desc": "Nigeria-Naira"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Norway",
+      "currency": "Krone",
+      "exchange_rate": "10.538",
+      "src_line_nbr": "134",
+      "country_currency_desc": "Norway-Krone"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Oman",
+      "currency": "Rial",
+      "exchange_rate": "0.385",
+      "src_line_nbr": "135",
+      "country_currency_desc": "Oman-Rial"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Pakistan",
+      "currency": "Rupee",
+      "exchange_rate": "280.0",
+      "src_line_nbr": "136",
+      "country_currency_desc": "Pakistan-Rupee"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Palau",
+      "currency": "Dollar",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "137",
+      "country_currency_desc": "Palau-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Panama",
+      "currency": "Balboa",
+      "exchange_rate": "283.37",
+      "src_line_nbr": "138",
+      "country_currency_desc": "Panama-Balboa"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Panama",
+      "currency": "Dolares",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "139",
+      "country_currency_desc": "Panama-Dolares"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Papua New Guinea",
+      "currency": "Kina",
+      "exchange_rate": "3.922",
+      "src_line_nbr": "140",
+      "country_currency_desc": "Papua New Guinea-Kina"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Paraguay",
+      "currency": "Guarani",
+      "exchange_rate": "7961.25",
+      "src_line_nbr": "141",
+      "country_currency_desc": "Paraguay-Guarani"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Peru",
+      "currency": "Sol",
+      "exchange_rate": "3.657",
+      "src_line_nbr": "142",
+      "country_currency_desc": "Peru-Sol"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Philippines",
+      "currency": "Peso",
+      "exchange_rate": "57.239",
+      "src_line_nbr": "143",
+      "country_currency_desc": "Philippines-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Poland",
+      "currency": "Zloty",
+      "exchange_rate": "3.867",
+      "src_line_nbr": "144",
+      "country_currency_desc": "Poland-Zloty"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Portugal",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "145",
+      "country_currency_desc": "Portugal-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Qatar",
+      "currency": "Riyal",
+      "exchange_rate": "3.645",
+      "src_line_nbr": "146",
+      "country_currency_desc": "Qatar-Riyal"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Republic Of North Macedonia",
+      "currency": "Denar",
+      "exchange_rate": "56.54",
+      "src_line_nbr": "147",
+      "country_currency_desc": "Republic Of North Macedonia-Denar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Romania",
+      "currency": "New Leu",
+      "exchange_rate": "4.597",
+      "src_line_nbr": "148",
+      "country_currency_desc": "Romania-New Leu"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Russia",
+      "currency": "Ruble",
+      "exchange_rate": "84.85",
+      "src_line_nbr": "149",
+      "country_currency_desc": "Russia-Ruble"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Rwanda",
+      "currency": "Franc",
+      "exchange_rate": "1385.0",
+      "src_line_nbr": "150",
+      "country_currency_desc": "Rwanda-Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Sao Tome & Principe",
+      "currency": "New Dobras",
+      "exchange_rate": "22.711",
+      "src_line_nbr": "151",
+      "country_currency_desc": "Sao Tome & Principe-New Dobras"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Saudi Arabia",
+      "currency": "Riyal",
+      "exchange_rate": "3.75",
+      "src_line_nbr": "152",
+      "country_currency_desc": "Saudi Arabia-Riyal"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Senegal",
+      "currency": "Cfa Franc",
+      "exchange_rate": "604.5",
+      "src_line_nbr": "153",
+      "country_currency_desc": "Senegal-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Serbia",
+      "currency": "Dinar",
+      "exchange_rate": "108.11",
+      "src_line_nbr": "154",
+      "country_currency_desc": "Serbia-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Seychelles",
+      "currency": "Rupee",
+      "exchange_rate": "14.312",
+      "src_line_nbr": "155",
+      "country_currency_desc": "Seychelles-Rupee"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Sierra Leone",
+      "currency": "Leone",
+      "exchange_rate": "22.6",
+      "src_line_nbr": "156",
+      "country_currency_desc": "Sierra Leone-Leone"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Sierra Leone",
+      "currency": "Old Leone",
+      "exchange_rate": "21.4",
+      "src_line_nbr": "157",
+      "country_currency_desc": "Sierra Leone-Old Leone"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Singapore",
+      "currency": "Dollar",
+      "exchange_rate": "1.342",
+      "src_line_nbr": "158",
+      "country_currency_desc": "Singapore-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Slovakia",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "159",
+      "country_currency_desc": "Slovakia-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Slovenia",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "160",
+      "country_currency_desc": "Slovenia-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Solomon Islands",
+      "currency": "Dollar",
+      "exchange_rate": "8.006",
+      "src_line_nbr": "161",
+      "country_currency_desc": "Solomon Islands-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Somali",
+      "currency": "Shilling",
+      "exchange_rate": "568.0",
+      "src_line_nbr": "162",
+      "country_currency_desc": "Somali-Shilling"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "South Africa",
+      "currency": "Rand",
+      "exchange_rate": "18.366",
+      "src_line_nbr": "163",
+      "country_currency_desc": "South Africa-Rand"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "South Sudan",
+      "currency": "Sudanese Pound",
+      "exchange_rate": "4500.0",
+      "src_line_nbr": "164",
+      "country_currency_desc": "South Sudan-Sudanese Pound"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Spain",
+      "currency": "Euro",
+      "exchange_rate": "0.924",
+      "src_line_nbr": "165",
+      "country_currency_desc": "Spain-Euro"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Sri Lanka",
+      "currency": "Rupee",
+      "exchange_rate": "296.15",
+      "src_line_nbr": "166",
+      "country_currency_desc": "Sri Lanka-Rupee"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "St. Lucia",
+      "currency": "East Caribbean Dollar",
+      "exchange_rate": "2.7",
+      "src_line_nbr": "167",
+      "country_currency_desc": "St. Lucia-East Caribbean Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Sudan",
+      "currency": "Pound",
+      "exchange_rate": "2020.0",
+      "src_line_nbr": "168",
+      "country_currency_desc": "Sudan-Pound"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Suriname",
+      "currency": "Dollar",
+      "exchange_rate": "36.339",
+      "src_line_nbr": "169",
+      "country_currency_desc": "Suriname-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Sweden",
+      "currency": "Krona",
+      "exchange_rate": "10.02",
+      "src_line_nbr": "170",
+      "country_currency_desc": "Sweden-Krona"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Switzerland",
+      "currency": "Franc",
+      "exchange_rate": "0.881",
+      "src_line_nbr": "171",
+      "country_currency_desc": "Switzerland-Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Syria",
+      "currency": "Pound",
+      "exchange_rate": "12000.0",
+      "src_line_nbr": "172",
+      "country_currency_desc": "Syria-Pound"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Taiwan",
+      "currency": "Dollar",
+      "exchange_rate": "33.204",
+      "src_line_nbr": "173",
+      "country_currency_desc": "Taiwan-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-05-30",
+      "country": "Taiwan",
+      "currency": "Dollar",
+      "exchange_rate": "29.851",
+      "src_line_nbr": "174",
+      "country_currency_desc": "Taiwan-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Tajikistan",
+      "currency": "Somoni",
+      "exchange_rate": "10.82",
+      "src_line_nbr": "175",
+      "country_currency_desc": "Tajikistan-Somoni"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Tanzania",
+      "currency": "Shilling",
+      "exchange_rate": "2615.0",
+      "src_line_nbr": "176",
+      "country_currency_desc": "Tanzania-Shilling"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Thailand",
+      "currency": "Baht",
+      "exchange_rate": "33.91",
+      "src_line_nbr": "177",
+      "country_currency_desc": "Thailand-Baht"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Timor",
+      "currency": "Leste-Dili",
+      "exchange_rate": "1.0",
+      "src_line_nbr": "178",
+      "country_currency_desc": "Timor-Leste-Dili"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Togo",
+      "currency": "Cfa Franc",
+      "exchange_rate": "604.5",
+      "src_line_nbr": "179",
+      "country_currency_desc": "Togo-Cfa Franc"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Tonga",
+      "currency": "Pa'Anga",
+      "exchange_rate": "2.345",
+      "src_line_nbr": "180",
+      "country_currency_desc": "Tonga-Pa'Anga"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Trinidad & Tobago",
+      "currency": "Dollar",
+      "exchange_rate": "6.744",
+      "src_line_nbr": "181",
+      "country_currency_desc": "Trinidad & Tobago-Dollar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Tunisia",
+      "currency": "Dinar",
+      "exchange_rate": "3.109",
+      "src_line_nbr": "182",
+      "country_currency_desc": "Tunisia-Dinar"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Turkey",
+      "currency": "New Lira",
+      "exchange_rate": "37.934",
+      "src_line_nbr": "183",
+      "country_currency_desc": "Turkey-New Lira"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Turkmenistan",
+      "currency": "New Manat",
+      "exchange_rate": "3.491",
+      "src_line_nbr": "184",
+      "country_currency_desc": "Turkmenistan-New Manat"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Uganda",
+      "currency": "Shilling",
+      "exchange_rate": "3655.0",
+      "src_line_nbr": "185",
+      "country_currency_desc": "Uganda-Shilling"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Ukraine",
+      "currency": "Hryvnia",
+      "exchange_rate": "41.356",
+      "src_line_nbr": "186",
+      "country_currency_desc": "Ukraine-Hryvnia"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "United Arab Emirates",
+      "currency": "Dirham",
+      "exchange_rate": "3.673",
+      "src_line_nbr": "187",
+      "country_currency_desc": "United Arab Emirates-Dirham"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "United Kingdom",
+      "currency": "Pound",
+      "exchange_rate": "0.772",
+      "src_line_nbr": "188",
+      "country_currency_desc": "United Kingdom-Pound"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Uruguay",
+      "currency": "Peso",
+      "exchange_rate": "42.15",
+      "src_line_nbr": "189",
+      "country_currency_desc": "Uruguay-Peso"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Uzbekistan",
+      "currency": "Som",
+      "exchange_rate": "12932.16",
+      "src_line_nbr": "190",
+      "country_currency_desc": "Uzbekistan-Som"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Vanuatu",
+      "currency": "Vatu",
+      "exchange_rate": "121.2",
+      "src_line_nbr": "191",
+      "country_currency_desc": "Vanuatu-Vatu"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Venezuela",
+      "currency": "Bolivar Soberano",
+      "exchange_rate": "69.393",
+      "src_line_nbr": "192",
+      "country_currency_desc": "Venezuela-Bolivar Soberano"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-04-15",
+      "country": "Venezuela",
+      "currency": "Bolivar Soberano",
+      "exchange_rate": "78.395",
+      "src_line_nbr": "193",
+      "country_currency_desc": "Venezuela-Bolivar Soberano"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Venezuela",
+      "currency": "Fuerte",
+      "exchange_rate": "248832.0",
+      "src_line_nbr": "194",
+      "country_currency_desc": "Venezuela-Fuerte"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Vietnam",
+      "currency": "Dong",
+      "exchange_rate": "25565.0",
+      "src_line_nbr": "195",
+      "country_currency_desc": "Vietnam-Dong"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Western Samoa",
+      "currency": "Tala",
+      "exchange_rate": "2.723",
+      "src_line_nbr": "196",
+      "country_currency_desc": "Western Samoa-Tala"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Yemen",
+      "currency": "Rial",
+      "exchange_rate": "528.0",
+      "src_line_nbr": "197",
+      "country_currency_desc": "Yemen-Rial"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Zambia",
+      "currency": "New Kwacha",
+      "exchange_rate": "28.05",
+      "src_line_nbr": "198",
+      "country_currency_desc": "Zambia-New Kwacha"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-06-16",
+      "country": "Zambia",
+      "currency": "New Kwacha",
+      "exchange_rate": "24.175",
+      "src_line_nbr": "199",
+      "country_currency_desc": "Zambia-New Kwacha"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Zimbabwe",
+      "currency": "Gold",
+      "exchange_rate": "25.427",
+      "src_line_nbr": "200",
+      "country_currency_desc": "Zimbabwe-Gold"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Zimbabwe",
+      "currency": "Rtgs",
+      "exchange_rate": "13.635",
+      "src_line_nbr": "201",
+      "country_currency_desc": "Zimbabwe-Rtgs"
+    }
+  ]
+}

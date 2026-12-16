@@ -1,0 +1,6 @@
+name: treasury_history
+version: '1.0.0'
+config-version: 2
+profile: treasury_history
+model-paths: [models]
+test-paths: [tests]

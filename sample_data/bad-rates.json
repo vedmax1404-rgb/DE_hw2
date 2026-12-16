@@ -1,0 +1,25 @@
+{
+  "report_date": "2025-03-31",
+  "captured_at": "2026-12-15T21:02:01.133907+00:00",
+  "total_count": 2,
+  "data": [
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Afghanistan",
+      "currency": "Afghani",
+      "exchange_rate": "70.86",
+      "src_line_nbr": "1",
+      "country_currency_desc": "Afghanistan-Afghani"
+    },
+    {
+      "record_date": "2025-03-31",
+      "effective_date": "2025-03-31",
+      "country": "Albania",
+      "currency": "Lek",
+      "exchange_rate": "0",
+      "src_line_nbr": "1",
+      "country_currency_desc": "Albania-Lek"
+    }
+  ]
+}

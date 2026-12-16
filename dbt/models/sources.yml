@@ -1,0 +1,15 @@
+version: 2
+sources:
+  - name: ods
+    schema: ods
+    tables:
+      - name: exchange_rates
+models:
+  - name: exchange_rate_history
+    columns:
+      - name: country
+        data_tests: [not_null]
+      - name: currency
+        data_tests: [not_null]
+      - name: valid_from
+        data_tests: [not_null]
