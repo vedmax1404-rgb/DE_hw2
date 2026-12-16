@@ -40,7 +40,7 @@ dbt и SCD2
 
 Запуск
 
-Откройте каталог `hw_2` в PowerShell и запустите Docker Desktop.
+Запустите Docker Desktop и откройте в PowerShell каталог проекта, содержащий docker-compose.yml
 
 ```
 Copy-Item .env.example .env
